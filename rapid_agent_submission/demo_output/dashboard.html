@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opportunity Scout Agent</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172026;
+      --muted: #5f6b76;
+      --line: #d8e0e7;
+      --panel: #f7f9fb;
+      --accent: #116d6e;
+      --accent-2: #9b3d12;
+      --good: #0f7a39;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: #ffffff; }
+    header { padding: 32px 40px 20px; border-bottom: 1px solid var(--line); }
+    main { padding: 28px 40px 40px; max-width: 1240px; }
+    h1 { margin: 0 0 8px; font-size: 32px; line-height: 1.1; letter-spacing: 0; }
+    h2 { margin: 28px 0 12px; font-size: 18px; letter-spacing: 0; }
+    p { max-width: 920px; line-height: 1.55; }
+    .meta { color: var(--muted); }
+    .warning { color: var(--accent-2); font-weight: 700; }
+    .primary { display: grid; grid-template-columns: repeat(4, minmax(140px, 1fr)); gap: 12px; margin-top: 18px; }
+    .metric { border: 1px solid var(--line); border-radius: 8px; padding: 14px; background: var(--panel); min-height: 84px; }
+    .metric strong { display: block; font-size: 22px; color: var(--accent); margin-top: 6px; overflow-wrap: anywhere; }
+    table { width: 100%; border-collapse: collapse; border: 1px solid var(--line); }
+    th, td { padding: 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: #eef3f7; }
+    a { color: var(--accent); font-weight: 700; }
+    ol, ul { line-height: 1.55; padding-left: 22px; }
+    .split { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr); gap: 28px; align-items: start; }
+    @media (max-width: 820px) {
+      header, main { padding-left: 18px; padding-right: 18px; }
+      .primary, .split { grid-template-columns: 1fr; }
+      table { display: block; overflow-x: auto; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Opportunity Scout Agent</h1>
+    <div class="meta">Elastic-track hackathon demo. Generated 2026-05-31T06:38:18Z.</div>
+  </header>
+  <main>
+    <p class='warning'>GOOGLE_API_KEY not set; used deterministic planner for local demo.</p>
+    <p>Selected 4 safe candidate(s) from 5 scanned opportunities. The strongest angle is a human-approved scout that turns public prize and bounty data into a ranked action queue.</p>
+    <h2>Primary Recommendation</h2>
+    <p><a href="https://rapid-agent.devpost.com/">Google Cloud Rapid Agent Hackathon submission sprint</a></p>
+    <section class="primary">
+      <div class="metric">Score<strong>83.63</strong></div>
+      <div class="metric">Reward<strong>$5,000.00</strong></div>
+      <div class="metric">Trust<strong>92</strong></div>
+      <div class="metric">Scanned<strong>5</strong></div>
+    </section>
+    <section class="split">
+      <div>
+        <h2>Selected Queue</h2>
+        <table>
+          <thead><tr><th>Score</th><th>Opportunity</th><th>Kind</th><th>Reward</th><th>Deadline</th><th>Risk</th></tr></thead>
+          <tbody><tr><td>83.63</td><td><a href='https://rapid-agent.devpost.com/'>Google Cloud Rapid Agent Hackathon submission sprint</a></td><td>hackathon-submission</td><td>$5,000.00</td><td>-</td><td>-</td></tr><tr><td>60.37</td><td><a href='https://code4rena.com/audits'>Code4rena contest triage</a></td><td>audit-contest</td><td>$100.00</td><td>-</td><td>-</td></tr><tr><td>49.52</td><td><a href='https://rapid-agent.devpost.com/details/elastic-resources'>Elastic Agent Builder MCP setup</a></td><td>partner-integration</td><td>$0.00</td><td>-</td><td>No direct cash expected; use only if it creates eligibility/dev utility.</td></tr><tr><td>46.71</td><td><a href='https://openai.com/index/safety-bug-bounty/'>OpenAI safety bounty scope review</a></td><td>responsible-bounty</td><td>$0.00</td><td>-</td><td>No direct cash expected; use only if it creates eligibility/dev utility.</td></tr></tbody>
+        </table>
+      </div>
+      <div>
+        <h2>Next Actions</h2>
+        <ol><li>Open the rules for Google Cloud Rapid Agent Hackathon submission sprint, confirm eligibility, and list the exact required deliverables.</li><li>Check contest dates, prize pool, and required proof format for Code4rena contest triage.</li><li>Follow the Elastic setup for Elastic Agent Builder MCP setup, then verify that Google Cloud Agent Builder can list the MCP tools.</li><li>Stop before any account creation, submission, or claim step that requires a CAPTCHA, referral loop, or prohibited automation.</li></ol>
+        <h2>Guardrails</h2>
+        <ul><li>No auto-claiming, CAPTCHA solving, fake accounts, scraping private APIs, or referral abuse.</li><li>The agent may open and rank sources, but a human approves submissions and claims.</li><li>Testnet faucets are treated as developer utility, not cash income.</li><li>Risk language lowers confidence even when the reward looks attractive.</li></ul>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "name": "Google Cloud Rapid Agent Hackathon submission sprint",
+      "url": "https://rapid-agent.devpost.com/",
+      "enabled": true,
+      "kind": "hackathon-submission",
+      "cooldown_hours": 0,
+      "expected_usd": 5000,
+      "effort_minutes": 240,
+      "trust_score": 92,
+      "notes": "Build a Gemini and Google Cloud Agent Builder project with a partner MCP integration. Elastic track is the recommended angle for this repository because the project already mines public opportunity data and can use Elastic as search and memory."
+    },
+    {
+      "name": "Elastic Agent Builder MCP setup",
+      "url": "https://rapid-agent.devpost.com/details/elastic-resources",
+      "enabled": true,
+      "kind": "partner-integration",
+      "cooldown_hours": 0,
+      "expected_usd": 0,
+      "effort_minutes": 45,
+      "trust_score": 95,
+      "notes": "Create an Elastic Serverless project, load opportunity memory into an index, define ES|QL/search tools, and connect Google Cloud Agent Builder to the Elastic MCP endpoint."
+    },
+    {
+      "name": "OpenAI safety bounty scope review",
+      "url": "https://openai.com/index/safety-bug-bounty/",
+      "enabled": true,
+      "kind": "responsible-bounty",
+      "cooldown_hours": 24,
+      "expected_usd": 0,
+      "effort_minutes": 30,
+      "trust_score": 88,
+      "notes": "Only review allowed scope and responsible disclosure rules. No exploitation outside authorized program scope."
+    },
+    {
+      "name": "Code4rena contest triage",
+      "url": "https://code4rena.com/audits",
+      "enabled": true,
+      "kind": "audit-contest",
+      "cooldown_hours": 12,
+      "expected_usd": 100,
+      "effort_minutes": 90,
+      "trust_score": 74,
+      "notes": "Competitive contest opportunity. Requires real review work and proof-quality findings."
+    },
+    {
+      "name": "Grass dashboard health check",
+      "url": "https://app.getgrass.io/",
+      "enabled": true,
+      "kind": "passive-points-supporting-signal",
+      "cooldown_hours": 12,
+      "expected_usd": 0,
+      "effort_minutes": 2,
+      "trust_score": 50,
+      "notes": "Supporting workflow only. Use one real account, no fake activity, no CAPTCHA automation, no guaranteed cash claim."
+    }
+  ],
+  "feeds": [
+    {
+      "name": "Google Cloud Rapid Agent Hackathon",
+      "url": "https://rapid-agent.devpost.com/",
+      "enabled": true,
+      "kind": "cash-prize-feed",
+      "trust_score": 90,
+      "keywords": ["agent", "Elastic", "$5,000"],
+      "notes": "Primary target: public rules, partner tracks, and prize pool."
+    },
+    {
+      "name": "Devpost AI hackathons",
+      "url": "https://devpost.com/c/artificial-intelligence",
+      "enabled": true,
+      "kind": "cash-prize-feed",
+      "trust_score": 75,
+      "keywords": ["cash", "prizes", "$"],
+      "notes": "Pre-funded public hackathons."
+    },
+    {
+      "name": "Gitcoin contribution bounties",
+      "url": "https://www.gitcoin.co/contribute",
+      "enabled": true,
+      "kind": "bounty-feed",
+      "trust_score": 70,
+      "keywords": ["bounty", "$"],
+      "notes": "Small but realistic bounties."
+    },
+    {
+      "name": "Immunefi bounties",
+      "url": "https://immunefi.com/bug-bounty/",
+      "enabled": true,
+      "kind": "bug-bounty-feed",
+      "trust_score": 72,
+      "keywords": ["bounty", "$"],
+      "notes": "Authorized Web3 bug bounty programs only."
+    },
+    {
+      "name": "Sherlock contests",
+      "url": "https://audits.sherlock.xyz/contests",
+      "enabled": true,
+      "kind": "audit-contest-feed",
+      "trust_score": 70,
+      "keywords": ["contest", "reward", "$"],
+      "notes": "Competitive security contests."
+    }
+  ]
+}

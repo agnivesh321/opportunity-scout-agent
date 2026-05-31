@@ -1,0 +1,45 @@
+{
+  "run_id": "a914d93ef5a0d204",
+  "generated_at": "2026-05-31T06:38:18Z",
+  "planner": "deterministic",
+  "warning": "GOOGLE_API_KEY not set; used deterministic planner for local demo.",
+  "steps": [
+    {
+      "name": "scan_public_sources",
+      "tool": "opportunity_miner.build_opportunities",
+      "output_count": 5
+    },
+    {
+      "name": "rank_and_screen",
+      "tool": "risk_hits + score sort",
+      "selected_count": 4,
+      "rejected_count": 1
+    },
+    {
+      "name": "plan_next_actions",
+      "tool": "deterministic_planner",
+      "action_count": 4
+    },
+    {
+      "name": "export_partner_memory",
+      "partner_track": "Elastic",
+      "mcp_path": "Google Cloud Agent Builder -> Elastic Agent Builder MCP server",
+      "elastic_index": "opportunity-scout"
+    }
+  ],
+  "primary_recommendation": {
+    "id": "78c9bd225118d2a5",
+    "name": "Google Cloud Rapid Agent Hackathon submission sprint",
+    "source": "manual-claim",
+    "url": "https://rapid-agent.devpost.com/",
+    "kind": "hackathon-submission",
+    "score": 83.63,
+    "reward_usd": 5000.0,
+    "effort_minutes": 240.0,
+    "trust_score": 92,
+    "status": "READY",
+    "deadline_hint": "",
+    "why": "Build a Gemini and Google Cloud Agent Builder project with a partner MCP integration. Elastic track is the recommended angle for this repository because the project already mines public opportunity data and can use Elastic as search and memory.",
+    "risk": ""
+  }
+}

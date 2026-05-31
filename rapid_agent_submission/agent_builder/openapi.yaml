@@ -1,0 +1,65 @@
+openapi: 3.0.3
+info:
+  title: Opportunity Scout Agent Backend
+  version: "1.0.0"
+  description: Cloud Run API used by Google Cloud Agent Builder to refresh opportunity scans and create demo artifacts.
+servers:
+  - url: https://YOUR_CLOUD_RUN_URL
+paths:
+  /healthz:
+    get:
+      operationId: healthz
+      summary: Check service health.
+      responses:
+        "200":
+          description: Service health.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                  time:
+                    type: string
+  /mission:
+    post:
+      operationId: runMission
+      summary: Run an opportunity scouting mission.
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                goal:
+                  type: string
+                top:
+                  type: integer
+                  default: 5
+                no_fetch:
+                  type: boolean
+                  default: false
+                llm:
+                  type: string
+                  enum: [auto, always, off]
+                  default: auto
+                elastic_index:
+                  type: string
+                  default: opportunity-scout
+      responses:
+        "200":
+          description: Mission results and artifact paths.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  plan:
+                    type: object
+                  warning:
+                    type: string
+                    nullable: true
+                  artifacts:
+                    type: object

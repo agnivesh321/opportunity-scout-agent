@@ -1,0 +1,2 @@
+# The local demo uses only the Python standard library plus opportunity_miner.py.
+# Optional: set GOOGLE_API_KEY to let the demo call Gemini through the REST API.

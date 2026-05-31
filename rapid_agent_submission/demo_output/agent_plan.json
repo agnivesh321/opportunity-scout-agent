@@ -1,0 +1,113 @@
+{
+  "mode": "deterministic",
+  "generated_at": "2026-05-31T06:38:18Z",
+  "goal": "Find the best legitimate, zero-capital opportunity I can pursue this week. Prefer pre-funded hackathons, bounties, grants, and contests. Avoid scams, CAPTCHA automation, fake accounts, gambling, and referral-only schemes.",
+  "summary": "Selected 4 safe candidate(s) from 5 scanned opportunities. The strongest angle is a human-approved scout that turns public prize and bounty data into a ranked action queue.",
+  "primary_recommendation": {
+    "id": "78c9bd225118d2a5",
+    "name": "Google Cloud Rapid Agent Hackathon submission sprint",
+    "source": "manual-claim",
+    "url": "https://rapid-agent.devpost.com/",
+    "kind": "hackathon-submission",
+    "score": 83.63,
+    "reward_usd": 5000.0,
+    "effort_minutes": 240.0,
+    "trust_score": 92,
+    "status": "READY",
+    "deadline_hint": "",
+    "why": "Build a Gemini and Google Cloud Agent Builder project with a partner MCP integration. Elastic track is the recommended angle for this repository because the project already mines public opportunity data and can use Elastic as search and memory.",
+    "risk": ""
+  },
+  "selected": [
+    {
+      "id": "78c9bd225118d2a5",
+      "name": "Google Cloud Rapid Agent Hackathon submission sprint",
+      "source": "manual-claim",
+      "url": "https://rapid-agent.devpost.com/",
+      "kind": "hackathon-submission",
+      "score": 83.63,
+      "reward_usd": 5000.0,
+      "effort_minutes": 240.0,
+      "trust_score": 92,
+      "status": "READY",
+      "deadline_hint": "",
+      "why": "Build a Gemini and Google Cloud Agent Builder project with a partner MCP integration. Elastic track is the recommended angle for this repository because the project already mines public opportunity data and can use Elastic as search and memory.",
+      "risk": ""
+    },
+    {
+      "id": "d3063dc95f706783",
+      "name": "Code4rena contest triage",
+      "source": "manual-claim",
+      "url": "https://code4rena.com/audits",
+      "kind": "audit-contest",
+      "score": 60.37,
+      "reward_usd": 100.0,
+      "effort_minutes": 90.0,
+      "trust_score": 74,
+      "status": "READY",
+      "deadline_hint": "",
+      "why": "Competitive contest opportunity. Requires real review work and proof-quality findings.",
+      "risk": ""
+    },
+    {
+      "id": "85c39a9ecd46461e",
+      "name": "Elastic Agent Builder MCP setup",
+      "source": "manual-claim",
+      "url": "https://rapid-agent.devpost.com/details/elastic-resources",
+      "kind": "partner-integration",
+      "score": 49.52,
+      "reward_usd": 0.0,
+      "effort_minutes": 45.0,
+      "trust_score": 95,
+      "status": "READY",
+      "deadline_hint": "",
+      "why": "Create an Elastic Serverless project, load opportunity memory into an index, define ES|QL/search tools, and connect Google Cloud Agent Builder to the Elastic MCP endpoint.",
+      "risk": "No direct cash expected; use only if it creates eligibility/dev utility."
+    },
+    {
+      "id": "0cc2735c12a12cfa",
+      "name": "OpenAI safety bounty scope review",
+      "source": "manual-claim",
+      "url": "https://openai.com/index/safety-bug-bounty/",
+      "kind": "responsible-bounty",
+      "score": 46.71,
+      "reward_usd": 0.0,
+      "effort_minutes": 30.0,
+      "trust_score": 88,
+      "status": "READY",
+      "deadline_hint": "",
+      "why": "Only review allowed scope and responsible disclosure rules. No exploitation outside authorized program scope.",
+      "risk": "No direct cash expected; use only if it creates eligibility/dev utility."
+    }
+  ],
+  "rejected": [
+    {
+      "id": "f28ffa9890c87d56",
+      "name": "Grass dashboard health check",
+      "source": "manual-claim",
+      "url": "https://app.getgrass.io/",
+      "kind": "passive-points-supporting-signal",
+      "score": 5.98,
+      "reward_usd": 0.0,
+      "effort_minutes": 2.0,
+      "trust_score": 50,
+      "status": "READY",
+      "deadline_hint": "",
+      "why": "Supporting workflow only. Use one real account, no fake activity, no CAPTCHA automation, no guaranteed cash claim.",
+      "risk": "No direct cash expected; use only if it creates eligibility/dev utility.",
+      "rejection_reason": "risk terms: captcha"
+    }
+  ],
+  "next_actions": [
+    "Open the rules for Google Cloud Rapid Agent Hackathon submission sprint, confirm eligibility, and list the exact required deliverables.",
+    "Check contest dates, prize pool, and required proof format for Code4rena contest triage.",
+    "Follow the Elastic setup for Elastic Agent Builder MCP setup, then verify that Google Cloud Agent Builder can list the MCP tools.",
+    "Stop before any account creation, submission, or claim step that requires a CAPTCHA, referral loop, or prohibited automation."
+  ],
+  "guardrails": [
+    "No auto-claiming, CAPTCHA solving, fake accounts, scraping private APIs, or referral abuse.",
+    "The agent may open and rank sources, but a human approves submissions and claims.",
+    "Testnet faucets are treated as developer utility, not cash income.",
+    "Risk language lowers confidence even when the reward looks attractive."
+  ]
+}

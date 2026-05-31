@@ -1,0 +1,27 @@
+{
+  "index_patterns": ["opportunity-scout*"],
+  "template": {
+    "mappings": {
+      "properties": {
+        "@timestamp": { "type": "date" },
+        "opportunity_id": { "type": "keyword" },
+        "name": { "type": "text", "fields": { "keyword": { "type": "keyword", "ignore_above": 256 } } },
+        "source": { "type": "keyword" },
+        "url": { "type": "keyword" },
+        "kind": { "type": "keyword" },
+        "score": { "type": "float" },
+        "reward_usd": { "type": "float" },
+        "effort_minutes": { "type": "float" },
+        "trust_score": { "type": "integer" },
+        "status": { "type": "keyword" },
+        "deadline_hint": { "type": "text" },
+        "why": { "type": "text" },
+        "risk": { "type": "text" },
+        "search_text": { "type": "semantic_text" }
+      }
+    }
+  },
+  "_meta": {
+    "description": "Opportunity Scout Agent memory index for Elastic Agent Builder MCP tools."
+  }
+}

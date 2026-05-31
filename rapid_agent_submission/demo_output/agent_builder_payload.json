@@ -1,0 +1,21 @@
+{
+  "project_name": "Opportunity Scout Agent",
+  "partner_track": "Elastic",
+  "agent_builder": {
+    "runtime": "Google Cloud Agent Builder with Gemini",
+    "custom_backend": "Cloud Run service exposing /mission and /healthz",
+    "instructions_file": "rapid_agent_submission/agent_builder/system_instructions.md"
+  },
+  "partner_mcp": {
+    "provider": "Elastic Agent Builder MCP server",
+    "index": "opportunity-scout",
+    "tool_notes": "See rapid_agent_submission/elastic/agent_builder_tools.md for suggested ES|QL-backed tools."
+  },
+  "demo_artifacts": {
+    "brief": "C:\\Users\\vishw\\OneDrive\\Documents\\New project\\rapid_agent_submission\\demo_output\\opportunity_brief.md",
+    "dashboard": "C:\\Users\\vishw\\OneDrive\\Documents\\New project\\rapid_agent_submission\\demo_output\\dashboard.html",
+    "opportunities": "C:\\Users\\vishw\\OneDrive\\Documents\\New project\\rapid_agent_submission\\demo_output\\opportunities.json",
+    "elastic_bulk": "C:\\Users\\vishw\\OneDrive\\Documents\\New project\\rapid_agent_submission\\demo_output\\elastic_bulk.ndjson",
+    "trace": "C:\\Users\\vishw\\OneDrive\\Documents\\New project\\rapid_agent_submission\\demo_output\\agent_trace.json"
+  }
+}
